@@ -17,7 +17,7 @@
 
 body {
   /* 4. Increase line-height */
-  line-height: 1.5;
+  line-height: 1.3;
   /* 5. Improve text rendering */
   -webkit-font-smoothing: antialiased;
 }
@@ -61,6 +61,7 @@ h1, h2, h3, h4, h5, h6 {
 body {
     display: flex;
     height: 100vh;
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
 
 .image-logo-container {
@@ -78,7 +79,6 @@ body {
     background-color: rgba(0, 0, 0, 0.16);
     margin-top: 8rem;
     font-size: var(--logo-font-size);
-    text-align: center;
     font-weight: 500;
     color: rgb(46, 52, 52);
 }
@@ -101,11 +101,54 @@ body {
     background-color: rgba(0, 0, 0, 0.043);
     position: absolute;
     bottom: 0px;
-    line-height: 1.4;
     font-size: max(0.9cqw, 10px);
     white-space: nowrap;
 }
 
 .credits a {
     color: inherit;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 2;
+    height: 100vh;
+    flex-wrap: wrap;
+    background-color: rgb(247, 248, 244);
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.intro-para {
+    padding: 45px;
+    max-inline-size: 60ch;
+}
+
+.form-container .form {
+    background-color: white;
+    padding: 18px 45px;
+}
+
+form button, 
+.form-content > p {
+    margin-left: 45px;
+}
+
+form label {
+    font-size: 0.8rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+}
+
+.form-item {
+    display: flex;
+    flex-direction: column;
 }
