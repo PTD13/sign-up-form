@@ -53,6 +53,11 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
+
+:root {
+    --logo-font-size: max(5cqw, 60px);
+}
+
 body {
     display: flex;
     height: 100vh;
@@ -61,21 +66,46 @@ body {
 .image-logo-container {
     position: relative;
     background-image: url("./background.avif");
-    flex-basis: 30%;
+    flex-basis: 33%;
     background-size: cover;
     background-repeat: no-repeat;
+    text-align: center;
+    flex-shrink: 1.5;
 }
 
 .logo-text {
     font-family: 'Fredoka', system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: rgba(0, 0, 0, 0.16);
+    margin-top: 8rem;
+    font-size: var(--logo-font-size);
+    text-align: center;
+    font-weight: 500;
+    color: rgb(46, 52, 52);
+}
+
+.logo-text span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    white-space: nowrap;
 }
 
 .logo {
-    width: 100px;
+    width: var(--logo-font-size);
     height: auto;
 }
 
 .credits {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.043);
     position: absolute;
-    bottom: 10px;
+    bottom: 0px;
+    line-height: 1.4;
+    font-size: max(0.9cqw, 10px);
+    white-space: nowrap;
+}
+
+.credits a {
+    color: inherit;
 }
