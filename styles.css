@@ -158,7 +158,7 @@ form button {
   border: none;
   padding: 15px 40px;
   font-weight: bold;
-  background-color: #b7f7f7;
+  background-color: #9aecf0;
   color: rgb(46, 52, 52);
   cursor: pointer;
   box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.15);
@@ -166,11 +166,28 @@ form button {
 }
 
 form button:hover {
-  background-color: #bdf1f1;
+  background-color: #8cd6da;
 }
 
 form button:active {
   background-color: #afe1e1;
+}
+
+form input {
+  appearance: none;
+
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+}
+
+form input:user-invalid {
+  border: 1px solid red;
+}
+
+form input:focus {
+  border: 1px solid #407bce;
+  outline: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
 }
 
 .form-content > p {
